@@ -1,0 +1,32 @@
+# ممنوع صوت أو أوزان في الريبو
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+*.zip
+*.tar
+*.tar.gz
+
+# بيانات تشغيل
+/content/
+/downloads/
+/tmp/
+runs/
+features/
+annotations/
+wavs/
+*.jsonl
+log*.txt
+
+# أسرار
+.env
+*token*
+*secret*
+__pycache__/
+*.pyc
